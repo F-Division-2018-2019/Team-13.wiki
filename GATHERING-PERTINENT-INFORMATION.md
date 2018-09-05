@@ -17,3 +17,18 @@ Please keep in mind that this robot climbed a specific tree with a specific trun
 
 # pick up objects and climb walls snakebot
 If you’re scared of snakes and robots, this new machine is bound to give you nightmares. Researchers have developed a “snakebot” composed of a series of round discs that sandwich foam bladders. A pneumatic tube and wires run down the center of the stacked modules, controlling the collapse of each bladder and causing the appendage to bend in that direction, like a contracting muscle bending a joint. When the researchers attached a suction cup to the end, powered with the same pneumatic tube, it could pick up and place objects, they report today in Science Robotics. The robot can also move around, crawling like an inchworm or rolling like a log. And with a suction cup at each end it can climb vertically up glass. The researchers envision modular blocks that can be assembled into different configurations beyond just snakes. A bot with pneumatic arms and legs could clean windows, fetch objects, or explore through small openings. ![](http://www.sciencemag.org/sites/default/files/styles/article_main_large/public/Science_VacBot_NoLogo.jpg?itok=YIBp8djc)
+
+# Snake-bot scales sandy slopes with sidewinder slither
+
+### Carnegie Mellon's modular robotic snake is able to traverse sandy environments, thanks to lessons learned fromsidewinder snakes.
+ ![](http://biorobotics.ri.cmu.edu/projects/modsnake/images/small2.png)
+
+If the Modsnake were to be placed on a sandy slope using this gait, parts of its body would dig into the sand -- which is not how a real snake sidewinds. Indeed, the Modsnake had real difficulty on sand and sandy slopes. Instead, the snake stretches its body out, staying low and increasing the amount its body in contact with the ground, using a series of wave motions to propel itself along by holding the parts of its body in contact with the ground still and only moving the parts it lifts off the ground.
+
+"We realized that the sidewinder snakes use a template for climbing on sand, two orthogonal waves that they can control independently," said Hamid Marvi, a postdoctoral fellow at Carnegie Mellon who conducted the experiments while he was a graduate student at Georgia Tech. "We used the snake robot to systematically study the failure modes in sidewinding. We learned there are three different failure regimes, which we can avoid by carefully adjusting the aspect ratio of the two waves, thus controlling the area of the body in contact with the sand."
+
+The Modsnake robot was programmed to move by passing both horizontal and vertical waves through its body in order to move through three-dimensional space.
+
+"Think of the motion as an elliptical cylinder enveloped by a revolving tread, similar to that of a tank," said Carnegie Mellon professor of robotics Howie Choset. "As the tread circulates around the cylinder, it is constantly placing itself down in front of the direction of motion and picking itself up in the back. The snake lifts some body segments while others remain on the ground, and as the slope increases, the cross section of the cylinder flattens." and it can really help out in knowing the environment situation.
+
+
