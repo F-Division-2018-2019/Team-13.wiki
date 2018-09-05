@@ -94,13 +94,13 @@ Sensors are used in everyday objects such as touch-sensitive elevator buttons (t
 An electric motor is an electrical machine that converts electrical energy into mechanical energy. Most electric motors operate through the interaction between the motor's magnetic field and winding currents to generate force in the form of rotation. Electric motors can be powered by direct current (DC) sources, such as from batteries, motor vehicles or rectifiers, or by alternating current (AC) sources, such as a power grid, inverters or electrical generators. An electric generator is mechanically identical to an electric motor, but operates in the reverse direction, accepting mechanical energy (such as from flowing water) and converting this mechanical energy into electrical energy.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Electric_motor.gif/220px-Electric_motor.gif)
 
-Slide switch:
+# Slide switch:
 Slide switches are  switches using a slider that moves or slides from the open(off)position to the closed(on) position.They allow control over current flow in a circuit without having to manually cut splice wire.This type switch is best used for controlling current flow in small projects.The most common switch is metal slide that make contact with metal parts on the switch.
 
 ![](https://www.globalspec.com/ImageRepository/LearnMore/20187/digi_key_slide_switch6cac292106cf4a399cc0702796852d82.png)
 
 
-Arduino Uno:
+# Arduino Uno:
 Auduino UNO is an open source platform used for building electronics projects.Arduino consists of both a physical programmable circuit board or microcontroller and a piece of software,or INTEGRATED DEVELOPMENT ENVIRONMENT(IDE)that runs compputer,used to write and upload computer code to the physical board.arduino does not need a separate piece of hardware called programmer in order to load a new code onto the board insted usb cable is used.
 ![](https://images-na.ssl-images-amazon.com/images/I/61QyLzbgefL._SL1000_.jpg)
 
