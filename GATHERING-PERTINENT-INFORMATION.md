@@ -70,6 +70,7 @@ Since 1964, NASA has sent 10 robotic explorers to fly by, orbit or rove around M
 |6|Connecting Rod|pull and activate the section next to it.
 |7| servo motor| continuous rotation 
 |8|battery | for power 
+|9|Arduino Uno| SOFTWARE
 
 # Brief Discription of each parts:
 * ### electronics and wires
@@ -101,6 +102,7 @@ Slide switches are  switches using a slider that moves or slides from the open(o
 
 Arduino Uno:
 Auduino UNO is an open source platform used for building electronics projects.Arduino consists of both a physical programmable circuit board or microcontroller and a piece of software,or INTEGRATED DEVELOPMENT ENVIRONMENT(IDE)that runs compputer,used to write and upload computer code to the physical board.arduino does not need a separate piece of hardware called programmer in order to load a new code onto the board insted usb cable is used.
+![](https://images-na.ssl-images-amazon.com/images/I/61QyLzbgefL._SL1000_.jpg)
 
 * # Gears
 A gear or cogwheel is a rotating machine part having cut teeth, or cogs, which mesh with another toothed part to transmit torque. Geared devices can change the speed, torque, and direction of a power source. Gears almost always produce a change in torque, creating a mechanical advantage, through their gear ratio, and thus may be considered a simple machine. The teeth on the two meshing gears all have the same shape.[1] Two or more meshing gears, working in a sequence, are called a gear train or a transmission. A gear can mesh with a linear toothed part, called a rack, producing translation instead of rotation.
