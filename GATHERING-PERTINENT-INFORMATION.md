@@ -58,15 +58,15 @@ Since 1964, NASA has sent 10 robotic explorers to fly by, orbit or rove around M
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKhwIrqT1c_QQsssOW4MvveAYJV8uuthZh8MqgJk96hTXTPn_mXw)
 
-# components and sub- components
+* # components and sub- components
 
-|sl.no| parts | mechanism
-|----|---|----
-|1|Electronics|communications and power to and from the computer brain.
-| 2| Microcontrollers|connected to a set of sensors to provide reflexes
-| 3 |Sensors | snake is in contact with anything, 
-|4|Motors used to move the various parts in each module
-|5|Gears |gears will allow for movement of the hinges.
-|6|Connecting Rod|pull and activate the section next to it.
-|7| servo| continuous rotation 
-|8|battery | for power 
+## |sl.no| parts | mechanism
+## |----|---|----
+## |1|Electronics|communications and power to and from the computer brain.
+## | 2| Microcontrollers|connected to a set of sensors to provide reflexes
+## | 3 |Sensors | snake is in contact with anything, 
+## |4|Motors used to move the various parts in each module
+## |5|Gears |gears will allow for movement of the hinges.
+## |6|Connecting Rod|pull and activate the section next to it.
+## |7| servo| continuous rotation 
+## |8|battery | for power 
