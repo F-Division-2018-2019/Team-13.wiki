@@ -38,7 +38,7 @@ If the Modsnake were to be placed on a sandy slope using this gait, parts of its
 
 The Modsnake robot was programmed to move by passing both horizontal and vertical waves through its body in order to move through three-dimensional space.
 
-"Think of the motion as an elliptical cylinder enveloped by a revolving tread, similar to that of a tank," said Carnegie Mellon professor of robotics Howie Choset. "As the tread circulates around the cylinder, it is constantly placing itself down in front of the direction of motion and picking itself up in the back. The snake lifts some body segments while others remain on the ground, and as the slope increases, the cross section of the cylinder flattens." and it can really help out in knowing the environment situation.
+"Think of the motion as an elliptical cylinder enveloped by a revolving tread, similar to that of a tank," said Carnegie Mellon professor of robotics Howie Choset. "As the tread circulates around the cylinder, it is constantly placing itself down in front of the direction of motion and picking itself up in the back. The snake lifts some body segments while others remain on the ground, and as the slope increases, the cross section of the cylinder flattens." and it can really help out in knowing the environment situation.[4]
 
 
 # A third-generation model of a snakebot being developed for Mars exploration
@@ -48,7 +48,7 @@ The Modsnake robot was programmed to move by passing both horizontal and vertica
 
 Snakes are unique creatures in that their bodies allow them to get into the cracks and crevices of the world that most other creatures cannot. Lacking rigid skeletons and extremities, snakes can contort their bodies in order to get into tiny holes, wrap around tree branches and slither over otherwise unmanageable rocks. These serpentine qualities are the inspiration for a new type of robotic, interplanetary probe, called a snakebot, being developed by engineers at NASA's Ames Research Center.
 
-Since 1964, NASA has sent 10 robotic explorers to fly by, orbit or rove around Mars, but snakebots will give scientists an unprecedented look at the Martian landscape. Snakebots, which could be ready by 2005, will be able to dig into the loose soil of Mars and burrow down to depths that other robotic probes can't get to. They can slither into the cracks of the planet's surface. "A snakebot could navigate over rough, steep terrain where a wheeled robotic rover would likely get stuck or topple," lead snakebot engineer Gary Haith says.
+Since 1964, NASA has sent 10 robotic explorers to fly by, orbit or rove around Mars, but snakebots will give scientists an unprecedented look at the Martian landscape. Snakebots, which could be ready by 2005, will be able to dig into the loose soil of Mars and burrow down to depths that other robotic probes can't get to. They can slither into the cracks of the planet's surface. "A snakebot could navigate over rough, steep terrain where a wheeled robotic rover would likely get stuck or topple," lead snakebot engineer Gary Haith says.[5]
 
 
 # DIY PROJECTS:
@@ -96,37 +96,37 @@ they carrier electrical signal to different parts of a machine involing current 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDJ-5qqqr7pVqBhG_6OOdJLJJ5Kyfb0_OIk9nu9djO2nKwO3BgM95H1JI)
 `fig 10 figure of electric cables . [10]`
 
-*#  microcontrollers
-Microcontrollers are used in automatically controlled products and devices, such as automobile engine control systems, implantable medical devices, remote controls, office machines, appliances, power tools, toys and other embedded systems. By reducing the size and cost compared to a design that uses a separate microprocessor, memory, and input/output devices, microcontrollers make it economical to digitally control even more devices and processes. Mixed signal microcontrollers are common, integrating analog components needed to control non-digital electronic systems.
+* #  microcontrollers
+Microcontrollers are used in automatically controlled products and devices, such as automobile engine control systems, implantable medical devices, remote controls, office machines, appliances, power tools, toys and other embedded systems. By reducing the size and cost compared to a design that uses a separate microprocessor, memory, and input/output devices, microcontrollers make it economical to digitally control even more devices and processes. Mixed signal microcontrollers are common, integrating analog components needed to control non-digital electronic systems.[11]
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/PIC18F8720.jpg/220px-PIC18F8720.jpg)
 `fig 11 . figure of microcontrollers .[11]`
 
 * # sensor
-Sensors are used in everyday objects such as touch-sensitive elevator buttons (tactile sensor) and lamps which dim or brighten by touching the base, besides innumerable applications of which most people are never aware. With advances in micromachinery and easy-to-use microcontroller platforms, the uses of sensors have expanded beyond the traditional fields of temperature, pressure or flow measurement,[1] for example into MARG sensors. Moreover, analog sensors such as potentiometers and force-sensing resistors are still widely used. Applications include manufacturing and machinery, airplanes and aerospace, cars, medicine, robotics and many other aspects of our day-to-day life
+Sensors are used in everyday objects such as touch-sensitive elevator buttons (tactile sensor) and lamps which dim or brighten by touching the base, besides innumerable applications of which most people are never aware. With advances in micromachinery and easy-to-use microcontroller platforms, the uses of sensors have expanded beyond the traditional fields of temperature, pressure or flow measurement,[1] for example into MARG sensors. Moreover, analog sensors such as potentiometers and force-sensing resistors are still widely used. Applications include manufacturing and machinery, airplanes and aerospace, cars, medicine, robotics and many other aspects of our day-to-day life [12]
 
 ![](https://www.electronicshub.org/wp-content/uploads/2015/02/Capacitive-Touch-Sensor-Principle.jpg)
 `fig 12. figure of sensors [12]`
 
 * # Motors -
 
-An electric motor is an electrical machine that converts electrical energy into mechanical energy. Most electric motors operate through the interaction between the motor's magnetic field and winding currents to generate force in the form of rotation. Electric motors can be powered by direct current (DC) sources, such as from batteries, motor vehicles or rectifiers, or by alternating current (AC) sources, such as a power grid, inverters or electrical generators. An electric generator is mechanically identical to an electric motor, but operates in the reverse direction, accepting mechanical energy (such as from flowing water) and converting this mechanical energy into electrical energy.
+An electric motor is an electrical machine that converts electrical energy into mechanical energy. Most electric motors operate through the interaction between the motor's magnetic field and winding currents to generate force in the form of rotation. Electric motors can be powered by direct current (DC) sources, such as from batteries, motor vehicles or rectifiers, or by alternating current (AC) sources, such as a power grid, inverters or electrical generators. An electric generator is mechanically identical to an electric motor, but operates in the reverse direction, accepting mechanical energy (such as from flowing water) and converting this mechanical energy into electrical energy.[13]
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Electric_motor.gif/220px-Electric_motor.gif)
 `fig 13 . figure of Motors [13]`
 
 # Slide switch:
-Slide switches are  switches using a slider that moves or slides from the open(off)position to the closed(on) position.They allow control over current flow in a circuit without having to manually cut splice wire.This type switch is best used for controlling current flow in small projects.The most common switch is metal slide that make contact with metal parts on the switch.
+Slide switches are  switches using a slider that moves or slides from the open(off)position to the closed(on) position.They allow control over current flow in a circuit without having to manually cut splice wire.This type switch is best used for controlling current flow in small projects.The most common switch is metal slide that make contact with metal parts on the switch.[14]
 
 ![](https://www.globalspec.com/ImageRepository/LearnMore/20187/digi_key_slide_switch6cac292106cf4a399cc0702796852d82.png)
 `fig 14. figure of slide switch [14]`
 
 
 # Arduino Uno:
-Auduino UNO is an open source platform used for building electronics projects.Arduino consists of both a physical programmable circuit board or microcontroller and a piece of software,or INTEGRATED DEVELOPMENT ENVIRONMENT(IDE)that runs compputer,used to write and upload computer code to the physical board.arduino does not need a separate piece of hardware called programmer in order to load a new code onto the board insted usb cable is used.
+Auduino UNO is an open source platform used for building electronics projects.Arduino consists of both a physical programmable circuit board or microcontroller and a piece of software,or INTEGRATED DEVELOPMENT ENVIRONMENT(IDE)that runs compputer,used to write and upload computer code to the physical board.arduino does not need a separate piece of hardware called programmer in order to load a new code onto the board insted usb cable is used.[15]
 ![](https://images-na.ssl-images-amazon.com/images/I/61QyLzbgefL._SL1000_.jpg)
 `fig 15 . figure of Auduino UNO [15]`
 
 * # Gears
-A gear or cogwheel is a rotating machine part having cut teeth, or cogs, which mesh with another toothed part to transmit torque. Geared devices can change the speed, torque, and direction of a power source. Gears almost always produce a change in torque, creating a mechanical advantage, through their gear ratio, and thus may be considered a simple machine. The teeth on the two meshing gears all have the same shape.[1] Two or more meshing gears, working in a sequence, are called a gear train or a transmission. A gear can mesh with a linear toothed part, called a rack, producing translation instead of rotation.
+A gear or cogwheel is a rotating machine part having cut teeth, or cogs, which mesh with another toothed part to transmit torque. Geared devices can change the speed, torque, and direction of a power source. Gears almost always produce a change in torque, creating a mechanical advantage, through their gear ratio, and thus may be considered a simple machine. The teeth on the two meshing gears all have the same shape.[1] Two or more meshing gears, working in a sequence, are called a gear train or a transmission. A gear can mesh with a linear toothed part, called a rack, producing translation instead of rotation.[16]
 ![](https://upload.wikimedia.org/wikipedia/commons/1/14/Gears_animation.gif)
 `fig 16 . figure of gears [16]`
 
@@ -134,7 +134,7 @@ A gear or cogwheel is a rotating machine part having cut teeth, or cogs, which m
 * # Connecting Rod
 A connecting rod is a rigid member which connects a piston to a crank or crankshaft in a reciprocating engine. Together with the crank, it forms a simple mechanism that converts reciprocating motion into rotating motion.
 
-A connecting rod may also convert rotating motion into reciprocating motion, its original use.[1] Earlier mechanisms, such as the chain, could only impart pulling motion. Being rigid, a connecting rod may transmit either push or pull, allowing the rod to rotate the crank through both halves of a revolution. In a few two-stroke engines the connecting rod is only required to push.
+A connecting rod may also convert rotating motion into reciprocating motion, its original use.[1] Earlier mechanisms, such as the chain, could only impart pulling motion. Being rigid, a connecting rod may transmit either push or pull, allowing the rod to rotate the crank through both halves of a revolution. In a few two-stroke engines the connecting rod is only required to push.[17]
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Haupt_und_Nebenpleuel_BMW_132.jpg/220px-Haupt_und_Nebenpleuel_BMW_132.jpg)
 `fig 17 . figure of Connecting Rod`
 
@@ -174,3 +174,34 @@ an electric battery is a device consisting of one or more electrochemical cells 
 [2]https://www.youtube.com/watch?v=8VLjDjXzTiU
 
 [3]http://www.sciencemag.org/news/2017/08/watch-snakebot-pick-objects-and-climb-walls
+
+[4]https://www.cnet.com/news/snake-bot-scales-sandy-slopes-with-sidewinder-slither/
+
+[5]https://electronics.howstuffworks.com/snakebot.htm
+diy
+
+[6]https://www.instructables.com/id/Snake-Robot-1/
+
+[7]https://learn.adafruit.com/crickit-snake-bot/overview
+
+[8]http://www.vikilabs.in/
+
+[9]https://blog.arduino.cc/2018/06/11/this-arduino-controlled-robot-slithers-like-a-snake/
+
+[11]https://en.wikipedia.org/wiki/Microcontroller
+
+[12]https://en.wikipedia.org/wiki/Sensor
+
+[13]https://en.wikipedia.org/wiki/motors
+
+[14]https://en.wikipedia.org/wiki/sliding switch
+
+[15] https://learn.sparkfun.com/tutorials/what-is-an-arduino
+
+[16]https://en.wikipedia.org/wiki/Gear
+
+[17]https://en.wikipedia.org/wiki/Connecting_httpsrod
+
+[18]https://en.wikipedia.org/wiki/Servomotor
+
+[19]https://en.wikipedia.org/wiki/batteries
