@@ -40,3 +40,9 @@ Snakes are unique creatures in that their bodies allow them to get into the crac
 
 Since 1964, NASA has sent 10 robotic explorers to fly by, orbit or rove around Mars, but snakebots will give scientists an unprecedented look at the Martian landscape. Snakebots, which could be ready by 2005, will be able to dig into the loose soil of Mars and burrow down to depths that other robotic probes can't get to. They can slither into the cracks of the planet's surface. "A snakebot could navigate over rough, steep terrain where a wheeled robotic rover would likely get stuck or topple," lead snakebot engineer Gary Haith says.
 
+
+# DIY PROJECTS:
+### The Lake Erie Mamba: a Reconfigurable Robot Snake
+
+### CRICKIT Snake Bot![](https://cdn-learn.adafruit.com/guides/images/000/002/094/medium800/blinka.JPG?1532728750)
+![](https://cdn-learn.adafruit.com/assets/assets/000/058/360/large1024mp4/robotics___cnc_ezgif-5-61b13e985c.mp4?1532989922)
