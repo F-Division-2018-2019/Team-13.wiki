@@ -68,7 +68,7 @@ Since 1964, NASA has sent 10 robotic explorers to fly by, orbit or rove around M
 |4|Motors used to move the various parts in each module
 |5|Gears |gears will allow for movement of the hinges.
 |6|Connecting Rod|pull and activate the section next to it.
-|7| servo| continuous rotation 
+|7| servo motor| continuous rotation 
 |8|battery | for power 
 
 # Brief Discription of each parts:
@@ -104,3 +104,19 @@ A connecting rod is a rigid member which connects a piston to a crank or cranksh
 A connecting rod may also convert rotating motion into reciprocating motion, its original use.[1] Earlier mechanisms, such as the chain, could only impart pulling motion. Being rigid, a connecting rod may transmit either push or pull, allowing the rod to rotate the crank through both halves of a revolution. In a few two-stroke engines the connecting rod is only required to push.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Haupt_und_Nebenpleuel_BMW_132.jpg/220px-Haupt_und_Nebenpleuel_BMW_132.jpg)
 
+# * servo motor
+
+Industrial servomotor
+The grey/green cylinder is the brush-type DC motor. The black section at the bottom contains the planetary reduction gear, and the black object on top of the motor is the optical rotary encoder for position feedback. This is the steering actuator of a large robot vehicle.
+
+Industrial servomotors and gearboxes, with standardised flange mountings for interchangeability
+A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
+
+Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.
+
+Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/3417_09_Servogetriebe.jpg/220px-3417_09_Servogetriebe.jpg)
+
+# * battery
+an electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars.[1] When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode.[2] The terminal marked negative is the source of electrons that when connected to an external circuit will flow and deliver energy to an external device. When a battery is connected to an external circuit, electrolytes are able to move as ions within, allowing the chemical reactions to be completed at the separate terminals and so deliver energy to the external circuit. It is the movement of those ions within the battery which allows current to flow out of the battery to perform work.[3] Historically the term "battery" specifically referred to a device composed of multiple cells, however the usage has evolved additionally to include devices composed of a single cell.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Batteries.jpg/250px-Batteries.jpg)
