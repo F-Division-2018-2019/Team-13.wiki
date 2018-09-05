@@ -32,3 +32,11 @@ The Modsnake robot was programmed to move by passing both horizontal and vertica
 "Think of the motion as an elliptical cylinder enveloped by a revolving tread, similar to that of a tank," said Carnegie Mellon professor of robotics Howie Choset. "As the tread circulates around the cylinder, it is constantly placing itself down in front of the direction of motion and picking itself up in the back. The snake lifts some body segments while others remain on the ground, and as the slope increases, the cross section of the cylinder flattens." and it can really help out in knowing the environment situation.
 
 
+# A third-generation model of a snakebot being developed for Mars exploration
+
+![](https://s.hswstatic.com/gif/snakebot-nasa7.jpg)
+
+Snakes are unique creatures in that their bodies allow them to get into the cracks and crevices of the world that most other creatures cannot. Lacking rigid skeletons and extremities, snakes can contort their bodies in order to get into tiny holes, wrap around tree branches and slither over otherwise unmanageable rocks. These serpentine qualities are the inspiration for a new type of robotic, interplanetary probe, called a snakebot, being developed by engineers at NASA's Ames Research Center.
+
+Since 1964, NASA has sent 10 robotic explorers to fly by, orbit or rove around Mars, but snakebots will give scientists an unprecedented look at the Martian landscape. Snakebots, which could be ready by 2005, will be able to dig into the loose soil of Mars and burrow down to depths that other robotic probes can't get to. They can slither into the cracks of the planet's surface. "A snakebot could navigate over rough, steep terrain where a wheeled robotic rover would likely get stuck or topple," lead snakebot engineer Gary Haith says.
+
