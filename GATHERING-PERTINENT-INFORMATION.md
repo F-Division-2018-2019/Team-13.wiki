@@ -42,7 +42,18 @@ Since 1964, NASA has sent 10 robotic explorers to fly by, orbit or rove around M
 
 
 # DIY PROJECTS:
-### The Lake Erie Mamba: a Reconfigurable Robot Snake
+* ##  The Lake Erie Mamba: a Reconfigurable Robot Snake
+![](https://cdn.instructables.com/FB2/4UJI/J0X53S14/FB24UJIJ0X53S14.LARGE.jpg)
 
-### CRICKIT Snake Bot![](https://cdn-learn.adafruit.com/guides/images/000/002/094/medium800/blinka.JPG?1532728750)
+* ## CRICKIT Snake Bot
+
+![](https://cdn-learn.adafruit.com/guides/images/000/002/094/medium800/blinka.JPG?1532728750)
 ![](https://cdn-learn.adafruit.com/assets/assets/000/058/360/large1024mp4/robotics___cnc_ezgif-5-61b13e985c.mp4?1532989922)
+
+* ## This Arduino-controlled robot slithers like a snake
+
+![](https://blog.arduino.cc/wp-content/uploads/2018/06/F7K9KCOJI4UIQKD.LARGE_.jpg)
+
+* ## Snake Robot [Arduino Project]
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKhwIrqT1c_QQsssOW4MvveAYJV8uuthZh8MqgJk96hTXTPn_mXw)
