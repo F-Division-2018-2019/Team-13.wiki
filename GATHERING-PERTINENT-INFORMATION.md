@@ -62,11 +62,45 @@ Since 1964, NASA has sent 10 robotic explorers to fly by, orbit or rove around M
 
 |sl.no| parts | mechanism
 |----|---|----
-|1|Electronics|communications and power to and from the computer brain.
+|1|Electronics and wires|communications and power to and from the computer brain.
 | 2| Microcontrollers|connected to a set of sensors to provide reflexes
-| 3 |Sensors | snake is in contact with anything, 
+| 3 |Sensors | snake is in contact with anything, !
 |4|Motors used to move the various parts in each module
 |5|Gears |gears will allow for movement of the hinges.
 |6|Connecting Rod|pull and activate the section next to it.
 |7| servo| continuous rotation 
 |8|battery | for power 
+
+# Brief Discription of each parts:
+* ### electronics and wires
+they carrier electrical signal to different parts of a machine involing current carriers and messassing signals with them 
+
+
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDJ-5qqqr7pVqBhG_6OOdJLJJ5Kyfb0_OIk9nu9djO2nKwO3BgM95H1JI)
+
+*#  microcontrollers
+Microcontrollers are used in automatically controlled products and devices, such as automobile engine control systems, implantable medical devices, remote controls, office machines, appliances, power tools, toys and other embedded systems. By reducing the size and cost compared to a design that uses a separate microprocessor, memory, and input/output devices, microcontrollers make it economical to digitally control even more devices and processes. Mixed signal microcontrollers are common, integrating analog components needed to control non-digital electronic systems.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/PIC18F8720.jpg/220px-PIC18F8720.jpg)
+
+* # sensor
+Sensors are used in everyday objects such as touch-sensitive elevator buttons (tactile sensor) and lamps which dim or brighten by touching the base, besides innumerable applications of which most people are never aware. With advances in micromachinery and easy-to-use microcontroller platforms, the uses of sensors have expanded beyond the traditional fields of temperature, pressure or flow measurement,[1] for example into MARG sensors. Moreover, analog sensors such as potentiometers and force-sensing resistors are still widely used. Applications include manufacturing and machinery, airplanes and aerospace, cars, medicine, robotics and many other aspects of our day-to-day life
+
+![](https://www.electronicshub.org/wp-content/uploads/2015/02/Capacitive-Touch-Sensor-Principle.jpg)
+
+* # Motors -
+
+An electric motor is an electrical machine that converts electrical energy into mechanical energy. Most electric motors operate through the interaction between the motor's magnetic field and winding currents to generate force in the form of rotation. Electric motors can be powered by direct current (DC) sources, such as from batteries, motor vehicles or rectifiers, or by alternating current (AC) sources, such as a power grid, inverters or electrical generators. An electric generator is mechanically identical to an electric motor, but operates in the reverse direction, accepting mechanical energy (such as from flowing water) and converting this mechanical energy into electrical energy.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Electric_motor.gif/220px-Electric_motor.gif)
+
+* # Gears
+A gear or cogwheel is a rotating machine part having cut teeth, or cogs, which mesh with another toothed part to transmit torque. Geared devices can change the speed, torque, and direction of a power source. Gears almost always produce a change in torque, creating a mechanical advantage, through their gear ratio, and thus may be considered a simple machine. The teeth on the two meshing gears all have the same shape.[1] Two or more meshing gears, working in a sequence, are called a gear train or a transmission. A gear can mesh with a linear toothed part, called a rack, producing translation instead of rotation.
+![](https://upload.wikimedia.org/wikipedia/commons/1/14/Gears_animation.gif)
+
+
+* # Connecting Rod
+A connecting rod is a rigid member which connects a piston to a crank or crankshaft in a reciprocating engine. Together with the crank, it forms a simple mechanism that converts reciprocating motion into rotating motion.
+
+A connecting rod may also convert rotating motion into reciprocating motion, its original use.[1] Earlier mechanisms, such as the chain, could only impart pulling motion. Being rigid, a connecting rod may transmit either push or pull, allowing the rod to rotate the crank through both halves of a revolution. In a few two-stroke engines the connecting rod is only required to push.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Haupt_und_Nebenpleuel_BMW_132.jpg/220px-Haupt_und_Nebenpleuel_BMW_132.jpg)
+
