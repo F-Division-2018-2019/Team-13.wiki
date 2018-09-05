@@ -136,7 +136,7 @@ A connecting rod is a rigid member which connects a piston to a crank or cranksh
 
 A connecting rod may also convert rotating motion into reciprocating motion, its original use.[1] Earlier mechanisms, such as the chain, could only impart pulling motion. Being rigid, a connecting rod may transmit either push or pull, allowing the rod to rotate the crank through both halves of a revolution. In a few two-stroke engines the connecting rod is only required to push.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Haupt_und_Nebenpleuel_BMW_132.jpg/220px-Haupt_und_Nebenpleuel_BMW_132.jpg)
-fig 17 . figure of Connecting Rod
+`fig 17 . figure of Connecting Rod`
 
 # * servo motors
 
@@ -150,13 +150,13 @@ Servomotors are not a specific class of motor although the term servomotor is of
 
 Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/3417_09_Servogetriebe.jpg/220px-3417_09_Servogetriebe.jpg)
-fig 18 . figure of servo motors .[18]
+f`ig 18 . figure of servo motors .[18]`
 
 # * battery
 an electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode. The terminal marked negative is the source of electrons that when connected to an external circuit will flow and deliver energy to an external device. When a battery is connected to an external circuit, electrolytes are able to move as ions within, allowing the chemical reactions to be completed at the separate terminals and so deliver energy to the external circuit. It is the movement of those ions within the battery which allows current to flow out of the battery to perform work. Historically the term "battery" specifically referred to a device composed of multiple cells, however the usage has evolved additionally to include devices composed of a single cell.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Batteries.jpg/250px-Batteries.jpg)
-fig 19 . figure of batteries [19]
+`fig 19 . figure of batteries [19]`
 
 # SOURCES
 1. YOUTUBE 
