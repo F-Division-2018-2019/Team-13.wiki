@@ -12,3 +12,6 @@ Newly launched museum is willing to make A bot through which they can show audie
 |------|-----|
 |electricity|sound|
 |sense|movement|
+
+
+# Black box model
