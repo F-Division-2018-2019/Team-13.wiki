@@ -5,3 +5,4 @@ Newly launched museum is willing to make A bot through which they can show audie
 ![](https://user-images.githubusercontent.com/42747208/49537164-46e33380-f8ee-11e8-86ba-681432b0dd7e.png)
 
 # Functional structure
+![](https://user-images.githubusercontent.com/42747208/49537481-210a5e80-f8ef-11e8-903c-6b35b94cc1f9.png)
