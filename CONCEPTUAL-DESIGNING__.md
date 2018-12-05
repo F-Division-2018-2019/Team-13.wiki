@@ -2,3 +2,4 @@
 Newly launched museum is willing to make A bot through which they can show audience the basic features looking like a black cobra that should sense to the touch and be easy to use it should be robust and aesthetically good looking within the cost of rupees 4 thousand and should work on batteries with the lenght of atleast 1.5 feet and diameter of 3cm which should become alert on touch on distinct points and raise its head up and enlongate its neck and rotate its head and make a hissing sound.
 
 # Task 2.2 -Use case diagram
+![](https://user-images.githubusercontent.com/42747208/49537164-46e33380-f8ee-11e8-86ba-681432b0dd7e.png)
