@@ -15,3 +15,6 @@ Newly launched museum is willing to make A bot through which they can show audie
 
 
 # Black box model
+![](https://user-images.githubusercontent.com/42747208/49538247-00430880-f8f1-11e8-93e1-e7226c6bac5d.png)
+
+# Glass box
