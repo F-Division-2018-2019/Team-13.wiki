@@ -6,3 +6,9 @@ Newly launched museum is willing to make A bot through which they can show audie
 
 # Functional structure
 ![](https://user-images.githubusercontent.com/42747208/49537481-210a5e80-f8ef-11e8-903c-6b35b94cc1f9.png)
+
+# list of output and input
+|input|output|
+|------|-----|
+|electricity|sound|
+|sense|movement|
