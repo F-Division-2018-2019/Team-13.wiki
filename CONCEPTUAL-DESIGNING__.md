@@ -21,3 +21,4 @@ Newly launched museum is willing to make A bot through which they can show audie
 ![](https://user-images.githubusercontent.com/42747208/49539045-c70b9800-f8f2-11e8-9b73-a59d7d7d8ab3.jpeg)
 
 # Morphological chart
+![](https://user-images.githubusercontent.com/42747208/49539440-ad1e8500-f8f3-11e8-82d5-f23eb92ab987.png)
